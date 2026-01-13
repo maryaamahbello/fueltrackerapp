@@ -1,0 +1,15 @@
+# Ignore database config
+config/database.php
+
+# Ignore environment files
+.env
+
+# Ignore logs
+*.log
+
+# Ignore vendor folders if any
+/vendor/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
